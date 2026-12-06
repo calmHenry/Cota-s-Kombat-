@@ -1,0 +1,8 @@
+{
+  "appId": "com.cotaskombat.game",
+  "appName": "Cotas Kombat",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
