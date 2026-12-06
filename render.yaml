@@ -1,0 +1,13 @@
+# Blueprint do Render (opcional). Também dá para criar o serviço manualmente (veja README.md).
+services:
+  - type: web
+    name: cota-s-kombat-server
+    runtime: node
+    plan: free            # troque por "starter" para o servidor nunca dormir
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - key: NODE_VERSION
+        value: 20
